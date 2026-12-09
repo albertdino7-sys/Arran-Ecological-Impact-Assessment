@@ -1,0 +1,3 @@
+fid,id,Name,description,timestamp,begin,end,altitudeMode,tessellate,extrude,visibility,drawOrder,icon,fid_2,NAME_2,PA_CODE,STATUS,EUROPEAN_C,TYPE,SITE_HA,FEATURE_HA,UPDATED,MPA_NETWOR,GEOGRAPHIC,Shape_Leng,Shape_Area,distance
+1,,southern plot,,,,,,-1,0,-1,,,2015,Tarbert Woods,8390,Current,UK0030286,BIOLOGICAL,1576.3,584.81,2014/06/13,N,MIXED,24812.2731233,5848106.48383,9979.87201610316
+2,,northern plot,,,,,,-1,0,-1,,,2015,Tarbert Woods,8390,Current,UK0030286,BIOLOGICAL,1576.3,584.81,2014/06/13,N,MIXED,24812.2731233,5848106.48383,9029.81008643404

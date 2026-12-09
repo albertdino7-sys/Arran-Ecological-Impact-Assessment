@@ -1,0 +1,2 @@
+eventID,occurrenceID,basisOfRecord,individualCount,organismQuantity,organismQuantityType,occurrenceStatus,scientificName,kingdom,phylum,class,order,family,infraspecificEpithet,taxonRank,...16,type,ownerInstitutionCode,Original_name,Species,Hill,Method,Count,Status,Identified_species
+SS-BBS-AUBA-E139-1,SS-BBS-AUBA-E139-1-1,AudioMoth,1,1,individuals,1,Nyctalus leisleri,Animalia,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,species,NA,Event,NA,Nyctalus leisleri,Nyctalus leisleri,South Hill,Acoustic bats,1,1,TRUE

@@ -1,0 +1,33 @@
+Hill,eventID,locality,Named_detections,Event_status
+North Hill,NS-BBS-AUBI-E139-1,///stocked.accusing.unclaimed,1,Named detections recorded
+North Hill,NS-BBS-AUBI-M149-1,///stocked.accusing.unclaimed,12,Named detections recorded
+North Hill,NS-BBS-AUBI-A149-1,///stocked.accusing.unclaimed,14,Named detections recorded
+North Hill,NS-BBS-AUBI-E149-1,///quantity.snoozing.modifies,1,Named detections recorded
+North Hill,NS-BBS-AUBI-E149-2,///sigh.swimmer.sedative,2,Named detections recorded
+North Hill,NS-BBS-AUBI-M159-1,///quantity.snoozing.modifies,3,Named detections recorded
+North Hill,NS-BBS-AUBI-M159-2,///sigh.swimmer.sedative,14,Named detections recorded
+North Hill,NS-BBS-AUBI-A159-1,///quantity.snoozing.modifies,3,Named detections recorded
+North Hill,NS-BBS-AUBI-A159-2,///sigh.swimmer.sedative,8,Named detections recorded
+North Hill,NS-BBS-AUBI-E159-1,///penny.prone.topics,2,Named detections recorded
+North Hill,NS-BBS-AUBI-E159-2,///gosh.sweetly.toads,8,Named detections recorded
+North Hill,NS-BBS-AUBI-M169-1,///penny.prone.topics,15,Named detections recorded
+North Hill,NS-BBS-AUBI-M169-2,///gosh.sweetly.toads,15,Named detections recorded
+South Hill,SS-BBS-AUBI-E139-1,///clays.managed.rocks,1,Named detections recorded
+South Hill,SS-BBS-AUBI-E139-2,///derailed.paler.sweetener,0,No named detection recorded
+South Hill,SS-BBS-AUBI-E139-3,///cone.tearfully.smelter,1,Named detections recorded
+South Hill,SS-BBS-AUBI-M149-1,///clays.managed.rocks,11,Named detections recorded
+South Hill,SS-BBS-AUBI-M149-2,///derailed.paler.sweetener,12,Named detections recorded
+South Hill,SS-BBS-AUBI-M149-3,///cone.tearfully.smelter,7,Named detections recorded
+South Hill,SS-BBS-AUBI-A149-1,///clays.managed.rocks,12,Named detections recorded
+South Hill,SS-BBS-AUBI-A149-2,///derailed.paler.sweetener,14,Named detections recorded
+South Hill,SS-BBS-AUBI-A149-3,///cone.tearfully.smelter,4,Named detections recorded
+South Hill,SS-BBS-AUBI-E149-1,///relegate.listening.greyhound,1,Named detections recorded
+South Hill,SS-BBS-AUBI-E149-2,///replace.teardrop.imparting,1,Named detections recorded
+South Hill,SS-BBS-AUBI-M159-1,///relegate.listening.greyhound,0,No named detection recorded
+South Hill,SS-BBS-AUBI-M159-2,///replace.teardrop.imparting,14,Named detections recorded
+South Hill,SS-BBS-AUBI-A159-1,///relegate.listening.greyhound,0,No named detection recorded
+South Hill,SS-BBS-AUBI-A159-2,///replace.teardrop.imparting,12,Named detections recorded
+South Hill,SS-BBS-AUBI-E159-1,///requiring.speared.cyber,1,Named detections recorded
+South Hill,SS-BBS-AUBI-E159-2,///sharpened.shapes.ruling,0,No named detection recorded
+South Hill,SS-BBS-AUBI-M169-1,///requiring.speared.cyber,0,No named detection recorded
+South Hill,SS-BBS-AUBI-M169-2,///sharpened.shapes.ruling,6,Named detections recorded

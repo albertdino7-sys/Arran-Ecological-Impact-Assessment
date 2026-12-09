@@ -1,0 +1,74 @@
+Hill,Species,Point_count,Acoustic,Detection_method
+North Hill,Anthus pratensis,1,0,Point count only
+North Hill,Ardea cinerea,1,0,Point count only
+North Hill,Certhia familiaris,1,1,Both methods
+North Hill,Coloeus monedula,1,1,Both methods
+North Hill,Cyanistes caeruleus,1,1,Both methods
+North Hill,Erithacus rubecula,1,1,Both methods
+North Hill,Fringilla coelebs,1,1,Both methods
+North Hill,Haematopus ostralegus,1,0,Point count only
+North Hill,Numenius arquata,1,0,Point count only
+North Hill,Parus major,1,1,Both methods
+North Hill,Periparus ater,1,1,Both methods
+North Hill,Prunella modularis,1,1,Both methods
+North Hill,Saxicola rubicola,1,1,Both methods
+North Hill,Tachybaptus ruficollis,1,0,Point count only
+North Hill,Troglodytes troglodytes,1,1,Both methods
+North Hill,Falco tinnunculus,1,0,Point count only
+North Hill,Aquila chrysaetos,1,0,Point count only
+North Hill,Carduelis carduelis,1,1,Both methods
+North Hill,Regulus regulus,1,1,Both methods
+North Hill,Turdus merula,1,1,Both methods
+South Hill,Accipiter nisus,1,0,Point count only
+South Hill,Motacilla cinerea,1,1,Both methods
+South Hill,Troglodytes troglodytes,1,1,Both methods
+South Hill,Coloeus monedula,1,1,Both methods
+South Hill,Fringilla coelebs,1,1,Both methods
+South Hill,Aegithalos caudatus,1,1,Both methods
+South Hill,Anthus pratensis,1,1,Both methods
+South Hill,Certhia familiaris,1,1,Both methods
+South Hill,Erithacus rubecula,1,1,Both methods
+South Hill,Spinus spinus,1,1,Both methods
+South Hill,Ardea cinerea,1,0,Point count only
+South Hill,Delichon urbicum,1,1,Both methods
+South Hill,Hirundo rustica,1,1,Both methods
+South Hill,Columba palumbus,1,0,Point count only
+South Hill,Periparus ater,1,1,Both methods
+North Hill,Streptopelia decaocto,0,1,Acoustic only
+North Hill,Phylloscopus collybita,0,1,Acoustic only
+North Hill,Spinus spinus,0,1,Acoustic only
+North Hill,Turdus iliacus,0,1,Acoustic only
+North Hill,Turdus philomelos,0,1,Acoustic only
+North Hill,Aegithalos caudatus,0,1,Acoustic only
+North Hill,Alcedo atthis,0,1,Acoustic only
+North Hill,Phylloscopus inornatus,0,1,Acoustic only
+North Hill,Pyrrhocorax pyrrhocorax,0,1,Acoustic only
+North Hill,Motacilla alba,0,1,Acoustic only
+North Hill,Motacilla cinerea,0,1,Acoustic only
+North Hill,Pica pica,0,1,Acoustic only
+North Hill,Corvus corone,0,1,Acoustic only
+North Hill,Corvus corax,0,1,Acoustic only
+North Hill,Corvus cornix,0,1,Acoustic only
+North Hill,Corvus frugilegus,0,1,Acoustic only
+North Hill,Sylvia atricapilla,0,1,Acoustic only
+South Hill,Streptopelia decaocto,0,1,Acoustic only
+South Hill,Corvus corone,0,1,Acoustic only
+South Hill,Corvus frugilegus,0,1,Acoustic only
+South Hill,Cyanistes caeruleus,0,1,Acoustic only
+South Hill,Parus major,0,1,Acoustic only
+South Hill,Prunella modularis,0,1,Acoustic only
+South Hill,Saxicola rubicola,0,1,Acoustic only
+South Hill,Phylloscopus collybita,0,1,Acoustic only
+South Hill,Turdus iliacus,0,1,Acoustic only
+South Hill,Turdus philomelos,0,1,Acoustic only
+South Hill,Regulus regulus,0,1,Acoustic only
+South Hill,Carduelis carduelis,0,1,Acoustic only
+South Hill,Emberiza schoeniclus,0,1,Acoustic only
+South Hill,Alcedo atthis,0,1,Acoustic only
+South Hill,Phylloscopus inornatus,0,1,Acoustic only
+South Hill,Pyrrhocorax pyrrhocorax,0,1,Acoustic only
+South Hill,Chloris chloris,0,1,Acoustic only
+South Hill,Corvus corax,0,1,Acoustic only
+South Hill,Corvus cornix,0,1,Acoustic only
+South Hill,Anthus petrosus,0,1,Acoustic only
+South Hill,Linaria cannabina,0,1,Acoustic only

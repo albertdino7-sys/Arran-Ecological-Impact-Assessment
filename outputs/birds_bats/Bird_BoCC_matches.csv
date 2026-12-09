@@ -1,0 +1,32 @@
+Hill,Species,Method,Common_name,BoCC_status
+North Hill,Anthus pratensis,Point_count,Meadow pipit,Bird Population Status - amber
+North Hill,Haematopus ostralegus,Point_count,Oystercatcher,Bird Population Status - amber
+North Hill,Numenius arquata,Point_count,Curlew,Bird Population Status - red
+North Hill,Prunella modularis,Point_count,Dunnock,Bird Population Status - amber
+North Hill,Troglodytes troglodytes,Point_count,Wren,Bird Population Status - amber
+North Hill,Falco tinnunculus,Point_count,Kestrel,Bird Population Status - amber
+South Hill,Accipiter nisus,Point_count,Sparrowhawk,Bird Population Status - amber
+South Hill,Motacilla cinerea,Point_count,Grey wagtail,Bird Population Status - amber
+South Hill,Troglodytes troglodytes,Point_count,Wren,Bird Population Status - amber
+South Hill,Anthus pratensis,Point_count,Meadow pipit,Bird Population Status - amber
+South Hill,Delichon urbicum,Point_count,House martin,Bird Population Status - red
+South Hill,Columba palumbus,Point_count,Woodpigeon,Bird Population Status - amber
+North Hill,Prunella modularis,Acoustic,Dunnock,Bird Population Status - amber
+North Hill,Troglodytes troglodytes,Acoustic,Wren,Bird Population Status - amber
+North Hill,Turdus iliacus,Acoustic,Redwing,Bird Population Status - amber
+North Hill,Turdus philomelos,Acoustic,Song thrush,Bird Population Status - amber
+North Hill,Phylloscopus inornatus,Acoustic,Yellow-browed warbler,Bird Population Status - amber
+North Hill,Motacilla cinerea,Acoustic,Grey wagtail,Bird Population Status - amber
+North Hill,Corvus frugilegus,Acoustic,Rook,Bird Population Status - amber
+South Hill,Corvus frugilegus,Acoustic,Rook,Bird Population Status - amber
+South Hill,Prunella modularis,Acoustic,Dunnock,Bird Population Status - amber
+South Hill,Troglodytes troglodytes,Acoustic,Wren,Bird Population Status - amber
+South Hill,Turdus iliacus,Acoustic,Redwing,Bird Population Status - amber
+South Hill,Turdus philomelos,Acoustic,Song thrush,Bird Population Status - amber
+South Hill,Anthus pratensis,Acoustic,Meadow pipit,Bird Population Status - amber
+South Hill,Emberiza schoeniclus,Acoustic,Reed bunting,Bird Population Status - amber
+South Hill,Phylloscopus inornatus,Acoustic,Yellow-browed warbler,Bird Population Status - amber
+South Hill,Chloris chloris,Acoustic,Greenfinch,Bird Population Status - red
+South Hill,Delichon urbicum,Acoustic,House martin,Bird Population Status - red
+South Hill,Linaria cannabina,Acoustic,Linnet,Bird Population Status - red
+South Hill,Motacilla cinerea,Acoustic,Grey wagtail,Bird Population Status - amber

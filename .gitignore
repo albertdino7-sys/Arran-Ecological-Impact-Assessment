@@ -1,0 +1,9 @@
+# Local and user-specific files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+Thumbs.db
+# Raw data require explicit permission before tracking/sharing; add allowed datasets deliberately.
+# Sensitive map inputs and derived files must likewise be reviewed before publication.
